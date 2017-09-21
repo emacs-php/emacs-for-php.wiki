@@ -26,7 +26,7 @@ The definition by Doctrine is in [Doctrine Annotations — Doctrine Common 2.1 d
  */
 ```
 
-Tag syntax is relatively simple compared to annotation.  Tokens are generally divided by spaces ` ` and their parsing is basically easy.
+Tag syntax is relatively simple compared to annotation.  Tokens are generally divided by spaces ` ` and their parsing is basically easy.  (However, for each tag corresponding is required.)
 
 ## phpDocumentor
 
