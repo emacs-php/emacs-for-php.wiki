@@ -20,4 +20,6 @@ This project provides intelligent completion and refactoring tools.  It has both
 
 ## [Serenata](https://serenata.gitlab.io/)
 
+Atom's [php-ide-serenata](https://github.com/Gert-dev/php-ide-serenata/) plugin is used as a powerful replacement for php-ide,
+
 ## [Tenkawa PHP Language Server](https://github.com/tsufeki/tenkawa-php-language-server/)
